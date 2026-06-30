@@ -1,0 +1,2 @@
+Hello from Node.js!
+This file was created by a server-side script, not a browser.
